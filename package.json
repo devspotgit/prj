@@ -1,0 +1,29 @@
+{
+  "name": "prj",
+  "version": "1.0.0",
+  "description": "",
+  "main": "",
+  "scripts": {
+    "dev": "node ./prj/dev.js",
+    "build": "npx esbuild ./prj/main.jsx --bundle --outfile=./public/main.js && npx @tailwindcss/cli -i ./prj/style.css -o ./public/style.css && npx esbuild ./prj/server.js  --bundle --packages=external --format=esm --platform=node --outfile=./prj/index.js",
+    "start": "node ./prj/index.js",
+    "ssg": "tsx ./prj/ssg.jsx",
+    "cleanup": "node ./prj/cleanup.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.2.1",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.1",
+    "dotenv": "^17.4.2",
+    "esbuild": "^0.28.1",
+    "tailwindcss": "^4.3.1",
+    "tsx": "^4.22.4"
+  }
+}
