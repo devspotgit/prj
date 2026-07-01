@@ -1,9 +1,5 @@
-button{
-    background-color:blue;
-    padding:10px;
-    color:white;
-    border-radius:5px;
-}
+@import "./util/button_style.css";
+
 
 
 

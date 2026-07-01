@@ -36,6 +36,9 @@ function About(){
         <>
             <span className="text-blue-600">About Page</span>
             <p>Static content</p>
+            <div className="w-[200px] h-[200px] relative">
+                <img src="/img.jpg" className="absolute w-[100%] h-[100%] top-0 left-0 object-cover"/>
+            </div>
         </>
     )
 }
