@@ -71,7 +71,7 @@ export default [
     },
 
     {
-        url: "/about",
+        url: "/about.html",
         root: About,
         title: "About",
         description: "About Page",
@@ -79,7 +79,7 @@ export default [
     },
     
     {
-        url: "/contact",
+        url: "/contact.html",
         root: Contact,
         title: "Contact",
         description: "Contact Page",

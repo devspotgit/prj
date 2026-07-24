@@ -24,8 +24,8 @@ exec("npx esbuild ./prj/main.jsx --bundle --outfile=./dist/main.js && npx @tailw
         // generate only static pages 
         routes.forEach(async route => {
             if(!route.url.includes(":")){
-                const basename = path.basename(route.url)||"index"
-                const filename = basename+".html"  
+                const basename = path.basename(route.url)||"index.html"
+                const filename = basename 
                 const dirname = path.join(rootDir, path.dirname(route.url))
                 const param = route.data ? await data[route.data]() : null
                 const Root = route.root
