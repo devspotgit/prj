@@ -17,6 +17,10 @@ if(fs.existsSync(path.join(__dirname, "..", "public", "main.js"))){
     fs.rmSync(path.join(__dirname, "..", "public", "main.js"))
 }
 
+if(fs.existsSync(path.join(__dirname, "..", "public", "main.js.map"))){
+    fs.rmSync(path.join(__dirname, "..", "public", "main.js.map"))
+}
+
 if(fs.existsSync(path.join(__dirname, "..", "public", "style.css"))){
     fs.rmSync(path.join(__dirname, "..", "public", "style.css"))
 }
